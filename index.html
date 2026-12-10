@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <title>#MeToo e visibilità femminista in rete — Seminario Interattivo (Clark-Parsons, 2019)</title>
+  <meta name="description" content="Esplorazione interattiva del caso di studio di Rosemary Clark-Parsons (2019) su #MeToo, hashtag femminismo, sfera pubblica e teorie dei media." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Reading Progress -->
+  <div class="progress-bar-wrap" aria-hidden="true">
+    <div class="progress-bar-fill" id="scrollProgress"></div>
+  </div>
+
+  <!-- Sticky Seminar Navigation -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-badge">#MeToo</span>
+        <span class="brand-text-full">Sociologia dei Media</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Sezioni del seminario">
+        <a href="#genealogia" class="nav-link active">Genealogia</a>
+        <a href="#sezione-01" class="nav-link">01 · Letteratura</a>
+        <a href="#sezione-02" class="nav-link">02 · Metodi</a>
+        <a href="#sezione-03" class="nav-link">03 · Risultati</a>
+        <a href="#valutazione-critica" class="nav-link">Bilancio &amp; Critica</a>
+        <a href="#discussione-finale" class="nav-link">Aula</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-utility" id="projectorBtn" title="Ingrandisci testo per proiezione in aula">
+          Aa+
+        </button>
+        <button type="button" class="btn-utility" id="glossaryOpenBtn" title="Apri mappa degli autori e dei concetti">
+          Autori &amp; Teorie
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO (Slide 1 Top) -->
+  <section class="hero" id="top">
+    <div class="container">
+      <span class="eyebrow">Sociologia dei Media &bull; Seminario (60 minuti)</span>
+      <h1 class="hero-title">#MeToo e visibilit&agrave; femminista in rete</h1>
+      <p class="hero-subtitle">
+        Il caso di studio di Rosemary Clark-Parsons (2019) interpretato attraverso le teorie della sfera pubblica e dei media
+      </p>
+      <div class="accent-rule"></div>
+
+      <div class="hero-meta-grid">
+        <a href="#genealogia" class="hero-pill-card">
+          <span class="hero-pill-label">Origine &amp; Svolta Virale</span>
+          <span class="hero-pill-value">Tarana Burke (2006) &rarr; #MeToo (2017)</span>
+        </a>
+        <a href="#sezione-01" class="hero-pill-card">
+          <span class="hero-pill-label">Tensione Teorica</span>
+          <span class="hero-pill-value">Politica vs. Economia della visibilit&agrave;</span>
+        </a>
+        <a href="#sezione-02" class="hero-pill-card">
+          <span class="hero-pill-label">Annenberg Twitter Project</span>
+          <span class="hero-pill-value">27.419 tweet &bull; Finestra di 3 mesi</span>
+        </a>
+        <a href="#discussione-finale" class="hero-pill-card">
+          <span class="hero-pill-label">Valutazione &amp; Dibattito</span>
+          <span class="hero-pill-value">Diarchia di Urbinati &amp; 3 spunti d'aula</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GENEALOGIA & DIFFUSIONE VIRALE (Slides 1 & 2) -->
+  <section class="section" id="genealogia">
+    <div class="container">
+      <span class="eyebrow">Il Caso di Studio &bull; Genealogia</span>
+      <h2 class="section-title">Da Tarana Burke alla viralit&agrave; globale</h2>
+      <p class="section-intro">
+        Prima di diventare un fenomeno algoritmico planetario nell'ottobre 2017, <em>&ldquo;me too&rdquo;</em> nasce come pratica comunitaria radicata nell'intersezionalit&agrave; e nella cura reciproca. Clicca sulle tappe per esplorare la trasformazione del movimento.
+      </p>
+
+      <div class="timeline-tabs" role="tablist" aria-label="Filtra fasi genealogiche">
+        <button type="button" class="timeline-tab active" data-era="all">Tutte le tappe</button>
+        <button type="button" class="timeline-tab" data-era="2006">2006 &bull; Radici comunitarie</button>
+        <button type="button" class="timeline-tab" data-era="2017">2017 &bull; Hashtag femminismo</button>
+      </div>
+
+      <div class="split-grid">
+        <div class="media-frame" id="frameGenealogy">
+          <img
+            src="https://walrus-assets.s3.amazonaws.com/img/20180122111453/WEB_WomensMarch_Cockburn_ART-1.jpg"
+            alt="Cartelli di protesta durante la Women's March"
+            loading="lazy"
+            onerror="this.closest('.media-frame').classList.add('is-fallback')"
+          />
+          <svg class="svg-fallback" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrazione editoriale protesta femminista">
+            <rect width="600" height="380" fill="#221326" />
+            <circle cx="480" cy="90" r="130" fill="#581f45" opacity="0.55" />
+            <rect x="65" y="75" width="205" height="145" rx="10" transform="rotate(-5 65 75)" fill="#e85d75" />
+            <text x="85" y="135" fill="#fff" font-family="Georgia, serif" font-size="22" font-weight="bold" transform="rotate(-5 85 135)">ME TOO</text>
+            <text x="88" y="165" fill="#fff" font-family="sans-serif" font-size="13" transform="rotate(-5 88 165)">EMPATHY &amp; SOLIDARITY</text>
+            <rect x="295" y="95" width="225" height="150" rx="10" transform="rotate(4 295 95)" fill="#c84332" />
+            <text x="320" y="160" fill="#fff" font-family="Georgia, serif" font-size="21" font-weight="bold" transform="rotate(4 320 160)">#MeToo</text>
+            <text x="318" y="190" fill="#fbeae7" font-family="sans-serif" font-size="13" transform="rotate(4 318 190)">DAL PERSONALE AL POLITICO</text>
+            <path d="M0 320 Q150 285 300 315 T600 305 L600 380 L0 380 Z" fill="#371836" />
+          </svg>
+          <div class="media-caption">
+            <span>Mobilitazione collettiva e visibilit&agrave; nello spazio pubblico</span>
+            <span>Fonte: thewalrus.ca</span>
+          </div>
+        </div>
+
+        <div class="genealogy-list">
+          <div class="genealogy-item active" data-era="2006">
+            <div><strong>2006 &mdash; Tarana Burke:</strong> Fonda <em>&ldquo;me too&rdquo;</em> per giovani donne di colore.</div>
+            <div class="genealogy-detail">
+              Nasce fuori dalle piattaforme digitali come rete di supporto concreto per giovani sopravvissute afroamericane e minoranze spesso escluse dai centri antiviolenza istituzionali.
+            </div>
+          </div>
+
+          <div class="genealogy-item" data-era="2006">
+            <div><strong>Principio originario:</strong> Emancipazione attraverso l'empatia condivisa.</div>
+            <div class="genealogy-detail">
+              <em>&ldquo;Empowerment through empathy&rdquo;</em>: il riconoscimento reciproco tra pari spezza l'isolamento individuale prima ancora di rivolgersi ai media mainstream.
+            </div>
+          </div>
+
+          <div class="genealogy-item" data-era="2017">
+            <div><strong>15 ottobre 2017:</strong> Alyssa Milano rilancia l'hashtag dopo il caso Weinstein.</div>
+            <div class="genealogy-detail">
+              L'attrice invita le donne a rispondere <em>&ldquo;Me too&rdquo;</em> per rendere visibile l'ampiezza sistemica delle molestie e violenze sessuali, innescando una cascata globale.
+            </div>
+          </div>
+
+          <div class="genealogy-item accent-item" data-era="2017">
+            <div><strong>Femminismo degli hashtag:</strong> Metadati pubblici trasformati in protesta collettiva.</div>
+            <div class="genealogy-detail">
+              L'hashtag (<code>#</code>) funge da indice algoritmico e cornice discorsiva: aggrega testimonianze disperse in un archivio politico leggibile collettivamente.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Diffusione virale a picchi multipli (Slide 1 bottom + Slide 2 top) -->
+      <div class="viral-showcase">
+        <div class="stat-hero-box">
+          <span class="eyebrow">Diffusione Virale su Twitter &bull; Un fenomeno a picchi multipli</span>
+          <div class="big-stat-number" id="tweetCounter" data-target="109451">109.451</div>
+          <div class="big-stat-label">Tweet con #MeToo nelle prime 24 ore (Main, 2017)</div>
+          <div class="big-stat-sub">Oltre 12 milioni di interazioni su Facebook e riattivazioni costanti per mesi.</div>
+        </div>
+
+        <div class="chart-header-bar">
+          <div>
+            <strong style="color: var(--burgundy-700);">Finestra multi-picco (15 ott 2017 &ndash; 15 gen 2018):</strong>
+            <span style="font-size: 0.88rem; color: var(--ink-500);"> Seleziona un picco per capire le riattivazioni nel tempo</span>
+          </div>
+          <div class="peak-pills" id="peakPills">
+            <button type="button" class="peak-pill active" data-peak="0">15 Ott &bull; Esplosione 24h</button>
+            <button type="button" class="peak-pill" data-peak="1">Nov &bull; Inchieste &amp; Politica</button>
+            <button type="button" class="peak-pill" data-peak="2">6 Dic &bull; Silence Breakers</button>
+            <button type="button" class="peak-pill" data-peak="3">7 Gen &bull; Golden Globes / Time's Up</button>
+          </div>
+        </div>
+
+        <div class="viral-svg-wrap">
+          <svg id="multiPeakSvg" viewBox="0 0 820 210" style="width:100%; height:auto; display:block;" role="img" aria-label="Grafico interattivo dei picchi multipli di #MeToo">
+            <defs>
+              <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#c84332" stop-opacity="0.36" />
+                <stop offset="100%" stop-color="#c84332" stop-opacity="0.02" />
+              </linearGradient>
+            </defs>
+            <!-- Grid lines -->
+            <line x1="45" y1="30" x2="790" y2="30" stroke="#ebe4da" stroke-dasharray="4 4" />
+            <line x1="45" y1="95" x2="790" y2="95" stroke="#ebe4da" stroke-dasharray="4 4" />
+            <line x1="45" y1="165" x2="790" y2="165" stroke="#ddd3c5" />
+
+            <!-- Multi-peak area and curve -->
+            <path d="M55,165 L85,28 L125,118 L185,138 L245,78 L305,132 L380,142 L455,54 L520,128 L600,140 L685,44 L745,115 L785,136 L785,165 Z" fill="url(#areaGrad)" />
+            <path d="M55,165 L85,28 L125,118 L185,138 L245,78 L305,132 L380,142 L455,54 L520,128 L600,140 L685,44 L745,115 L785,136" fill="none" stroke="#c84332" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- Interactive Peak Nodes -->
+            <g class="peak-node" data-peak="0" style="cursor:pointer;">
+              <circle cx="85" cy="28" r="11" fill="#c84332" opacity="0.22" />
+              <circle cx="85" cy="28" r="6.5" fill="#c84332" stroke="#fff" stroke-width="2" />
+              <text x="85" y="190" text-anchor="middle" font-size="12" fill="#433a41" font-weight="600">15 Ott 2017</text>
+            </g>
+            <g class="peak-node" data-peak="1" style="cursor:pointer;">
+              <circle cx="245" cy="78" r="11" fill="#581f45" opacity="0.18" />
+              <circle cx="245" cy="78" r="6.5" fill="#581f45" stroke="#fff" stroke-width="2" />
+              <text x="245" y="190" text-anchor="middle" font-size="12" fill="#433a41" font-weight="600">Nov 2017</text>
+            </g>
+            <g class="peak-node" data-peak="2" style="cursor:pointer;">
+              <circle cx="455" cy="54" r="11" fill="#581f45" opacity="0.18" />
+              <circle cx="455" cy="54" r="6.5" fill="#581f45" stroke="#fff" stroke-width="2" />
+              <text x="455" y="190" text-anchor="middle" font-size="12" fill="#433a41" font-weight="600">Dic 2017</text>
+            </g>
+            <g class="peak-node" data-peak="3" style="cursor:pointer;">
+              <circle cx="685" cy="44" r="11" fill="#581f45" opacity="0.18" />
+              <circle cx="685" cy="44" r="6.5" fill="#581f45" stroke="#fff" stroke-width="2" />
+              <text x="685" y="190" text-anchor="middle" font-size="12" fill="#433a41" font-weight="600">Gen 2018</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="peak-info-card" id="peakDetailBox">
+          <div>
+            <strong id="peakTitle" style="color: var(--burgundy-700);">Picco 1 &mdash; 15-16 Ottobre 2017: L'innesco virale (109.451 tweet in 24h)</strong>
+            <p id="peakDesc" style="margin: 0.25rem 0 0; font-size: 0.92rem; color: var(--ink-700);">
+              Il tweet di Alyssa Milano post-Weinstein produce oltre 109.451 tweet in 24 ore (Main, 2017) e 12 milioni di interazioni Facebook. Qui Clark-Parsons estrae i 737 meta-tweet riflessivi del Sottocampione 1.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA E DEMOCRAZIA + JAKOBSON (Slide 2) -->
+  <section class="section section-alt">
+    <div class="container">
+      <span class="eyebrow">Lente Teorica &bull; Media e Democrazia</span>
+      <h2 class="section-title">Perch&eacute; #MeToo nasce sui social</h2>
+      <p class="section-intro">
+        La disintermediazione digitale trasforma l'architettura dello spazio pubblico: l'esperienza vissuta entra nella sfera civica senza passare dai gatekeeper tradizionali.
+      </p>
+
+      <div class="cards-grid-2" style="margin-bottom: 4rem;">
+        <article class="editorial-card">
+          <span class="card-tag">Disintermediazione</span>
+          <h3>Dal broadcasting ai molti</h3>
+          <p>Ogni sopravvissuta diventa emittente senza filtri editoriali.</p>
+        </article>
+        <article class="editorial-card">
+          <span class="card-tag">Relazione &amp; Sfera Pubblica</span>
+          <h3>Politica ontologica</h3>
+          <p>Il rapporto con l'altro entra nello spazio pubblico.</p>
+        </article>
+        <article class="editorial-card">
+          <span class="card-tag">Autonomia</span>
+          <h3>Post-rappresentanza</h3>
+          <p>Rete <em>single-issue</em> autonoma dai partiti di massa.</p>
+        </article>
+        <article class="editorial-card">
+          <span class="card-tag">Quotidiano Collettivo</span>
+          <h3>Micro-conversazioni civiche</h3>
+          <p>Lo scambio quotidiano assume valenza collettiva.</p>
+        </article>
+      </div>
+
+      <!-- Funzioni di Jakobson Interactive Dissector -->
+      <span class="eyebrow">Lente Teorica &bull; Funzioni di Jakobson</span>
+      <h2 class="section-title">Anatomia comunicativa di #MeToo</h2>
+      <p class="section-intro">
+        Seleziona ciascuna delle quattro funzioni linguistiche di Roman Jakobson (o clicca sui frammenti del messaggio) per osservare come due sole parole operino simultaneamente su pi&ugrave; livelli comunicativi.
+      </p>
+
+      <div class="jakobson-lab">
+        <div class="tweet-anatomy-box">
+          <div class="tweet-mock-header">
+            <span class="tweet-avatar">#</span>
+            <div>
+              <strong style="color:#fff;">Testimonianza in rete</strong>
+              <span> &bull; Anatomia funzionale dell'enunciato</span>
+            </div>
+          </div>
+          <div class="tweet-tokens">
+            <span class="j-token highlighted" data-jfunc="espressiva">&ldquo;Anch'io ho vissuto quel silenzio.&rdquo;</span>
+            <span class="j-token" data-jfunc="poetica"><strong>#MeToo</strong></span>
+            <span class="j-token" data-jfunc="referenziale">&mdash; Non &egrave; un caso isolato, &egrave; violenza sistemica.</span>
+            <span class="j-token" data-jfunc="conativa">Ascoltateci, prendete posizione (#ididnt).</span>
+          </div>
+        </div>
+
+        <div class="cards-grid-4" id="jakobsonCards">
+          <div class="editorial-card jakobson-card active" data-jfunc="espressiva">
+            <h4>Espressiva</h4>
+            <p>Voce al vissuto traumatico.</p>
+            <div class="jakobson-role">Focus: Mittente (Sopravvissuta)</div>
+          </div>
+          <div class="editorial-card jakobson-card" data-jfunc="conativa">
+            <h4>Conativa</h4>
+            <p>Richiamo diretto agli alleati.</p>
+            <div class="jakobson-role">Focus: Destinatario (Pubblico / Alleati)</div>
+          </div>
+          <div class="editorial-card jakobson-card" data-jfunc="poetica">
+            <h4>Poetica</h4>
+            <p>Sintesi di due parole.</p>
+            <div class="jakobson-role">Focus: Forma del messaggio (&ldquo;Me + Too&rdquo;)</div>
+          </div>
+          <div class="editorial-card jakobson-card" data-jfunc="referenziale">
+            <h4>Referenziale</h4>
+            <p>Denuncia della violenza sistemica.</p>
+            <div class="jakobson-role">Focus: Contesto strutturale</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEZIONE 01 BANNER (Slide 3 Top) -->
+  <div class="section-banner" id="sezione-01">
+    <div class="container">
+      <span class="eyebrow">Sezione 01 &bull; Revisione della Letteratura</span>
+      <h2 class="section-banner-title">Il dibattito sull'hashtag femminismo</h2>
+      <p class="section-banner-lead">
+        Come la letteratura femminista e le teorie della sfera pubblica valutano l'efficacia di #MeToo.
+      </p>
+      <div class="accent-rule burgundy" style="margin-bottom:0;"></div>
+    </div>
+  </div>
+
+  <!-- SEZIONE 01 CONTENT (Slides 3, 4, 5) -->
+  <section class="section">
+    <div class="container">
+      <!-- Due poli a confronto -->
+      <span class="eyebrow">Letteratura &bull; Due Poli a Confronto</span>
+      <h2 class="section-title">Gli hashtag producono vero cambiamento?</h2>
+      <p class="section-intro">
+        Usa il selettore per mettere a fuoco le due letture contrapposte nella letteratura sui media digitali e la svolta anti-essenzialista adottata da Clark-Parsons.
+      </p>
+
+      <div class="debate-poles-wrap" style="margin-bottom: 4.5rem;">
+        <div class="pole-selector" role="tablist">
+          <button type="button" class="pole-btn active" data-pole="all">Confronto completo</button>
+          <button type="button" class="pole-btn" data-pole="optimist">Polo Tecno-ottimista</button>
+          <button type="button" class="pole-btn" data-pole="pessimist">Polo Tecno-pessimista</button>
+          <button type="button" class="pole-btn" data-pole="both">Svolta Both/And (Butler)</button>
+        </div>
+
+        <div class="poles-columns">
+          <div class="pole-panel optimist" id="panelOptimist">
+            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--burgundy-700); margin-bottom: 0.75rem;">
+              Tecno-ottimisti
+            </h3>
+            <p style="margin-bottom: 0.65rem;"><strong>Autori:</strong> Benkler, Castells (2015), Shirky.</p>
+            <p style="margin: 0;"><strong>Lettura di #MeToo:</strong> Abbassa costi e apre nuove sfere pubbliche.</p>
+          </div>
+
+          <div class="pole-panel pessimist" id="panelPessimist">
+            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--terracotta-600); margin-bottom: 0.75rem;">
+              Tecno-pessimisti
+            </h3>
+            <p style="margin-bottom: 0.65rem;"><strong>Autori:</strong> Gladwell (2010), Morozov.</p>
+            <p style="margin: 0;"><strong>Lettura di #MeToo:</strong> Slacktivism simbolico e sorveglianza digitale.</p>
+          </div>
+        </div>
+
+        <div class="butler-synthesis-banner" id="panelButler">
+          Svolta anti-essenzialista (Butler, 1990): superare la logica binaria (<em>either/or</em>) verso una lettura inclusiva (<em>both/and</em>).
+        </div>
+      </div>
+
+      <!-- Critica al modello di Habermas (Slide 4 top) -->
+      <div style="margin-bottom: 4.5rem;">
+        <span class="eyebrow">Letteratura + Critica al Modello di Habermas</span>
+        <h2 class="section-title">#MeToo come politica della visibilit&agrave;</h2>
+        <p class="section-intro">
+          Contro l'ideale habermasiano di una sfera pubblica neutrale che chiede di sospendere le differenze private, l'attivismo femminista porta i corpi, i traumi e il conflitto al centro della deliberazione.
+        </p>
+
+        <div class="ruled-points">
+          <div class="ruled-point">
+            <strong>Attivismo discorsivo (Young):</strong> Nuove grammatiche contro norme che scusano gli abusi.
+          </div>
+          <div class="ruled-point">
+            <strong>Parola performativa (Butler):</strong> Ripetere l'atto destabilizza i discorsi egemoni.
+          </div>
+          <div class="ruled-point">
+            <span class="highlight-terracotta">Oltre Habermas:</span> Le identit&agrave; ferite non restano sospese ma entrano in scena.
+          </div>
+          <div class="ruled-point">
+            <strong>Conflitto vitale:</strong> Le <em>contentious performances</em> (Tilly e Tarrow) politicizzano il personale.
+          </div>
+        </div>
+      </div>
+
+      <!-- Il tribunale dell'opinione pubblica (Slide 4 bottom) -->
+      <div class="split-grid" style="margin-bottom: 4.5rem;">
+        <div>
+          <span class="eyebrow">Lente Teorica &bull; Opinione Pubblica e Sanzione</span>
+          <h2 class="section-title">Il tribunale dell'opinione pubblica</h2>
+          <div class="genealogy-list" style="margin-top: 1.5rem;">
+            <div class="ruled-point">
+              <strong>Critiche a #MeToo:</strong> Accusato di &ldquo;caccia alle streghe&rdquo; contro gli imputati.
+            </div>
+            <div class="ruled-point">
+              <strong>Eredit&agrave; Dreyfus (1894):</strong> L'opinione pubblica opera come tribunale permanente.
+            </div>
+            <div class="ruled-point">
+              <span class="highlight-terracotta">Democrazia sanzionatoria:</span> Sfiducia nelle sedi formali e sanzione mediatica diretta.
+            </div>
+            <div class="ruled-point">
+              <strong>Monete di visibilit&agrave;:</strong> L'hashtag diventa un <em>feminist meme event</em> (Thrift, 2014).
+            </div>
+          </div>
+        </div>
+
+        <div class="media-frame">
+          <img
+            src="https://i.etsystatic.com/49584425/r/il/a6b42b/6615986154/il_fullxfull.6615986154_bjeb.jpg"
+            alt="Quotidiani storici impilati — Il tribunale dell'opinione pubblica"
+            loading="lazy"
+            onerror="this.closest('.media-frame').classList.add('is-fallback')"
+          />
+          <svg class="svg-fallback" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrazione stampa e opinione pubblica">
+            <rect width="600" height="380" fill="#ebe4da" />
+            <rect x="70" y="45" width="460" height="290" rx="8" fill="#fcfaf7" stroke="#c8bfb3" stroke-width="2" transform="rotate(-2 300 190)" />
+            <rect x="85" y="55" width="430" height="270" rx="6" fill="#fff" stroke="#ddd3c5" stroke-width="2" transform="rotate(2 300 190)" />
+            <text x="120" y="110" fill="#1e191d" font-family="Georgia, serif" font-size="28" font-weight="bold">L'OPINIONE PUBBLICA</text>
+            <line x1="120" y1="125" x2="480" y2="125" stroke="#581f45" stroke-width="3" />
+            <text x="120" y="158" fill="#c84332" font-family="Georgia, serif" font-size="16" font-weight="bold">Dall'Affaire Dreyfus (1894) alla Sfera Digitale</text>
+            <rect x="120" y="178" width="165" height="95" fill="#f3e8ef" />
+            <rect x="305" y="178" width="175" height="14" fill="#ddd3c5" />
+            <rect x="305" y="202" width="175" height="14" fill="#ddd3c5" />
+            <rect x="305" y="226" width="155" height="14" fill="#ddd3c5" />
+            <rect x="305" y="250" width="135" height="14" fill="#ddd3c5" />
+          </svg>
+          <div class="media-caption">
+            <span>Dalla stampa dell'Affaire Dreyfus alla sanzione mediatica in rete</span>
+            <span>Fonte: etsy.com</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabella Politica vs Economia della visibilità (Slide 4 bottom + Slide 5 top) -->
+      <span class="eyebrow">Letteratura + Logica Algoritmica delle Piattaforme</span>
+      <h2 class="section-title">Politica vs economia della visibilit&agrave;</h2>
+      <p class="section-intro">
+        Muovi il cursore per esplorare la tensione strutturale tra l'azione trasformativa femminista (<em>politica della visibilit&agrave;</em>) e la cattura commerciale delle piattaforme (<em>economia della visibilit&agrave;</em>, Banet-Weiser 2018).
+      </p>
+
+      <div class="editorial-table-wrap">
+        <div class="tension-control-bar">
+          <div class="tension-slider-group">
+            <span style="font-size: 0.8rem; font-weight: 700; color: var(--burgundy-700);">Politica della visibilit&agrave;</span>
+            <input type="range" id="visibilitySlider" min="0" max="100" value="50" aria-label="Bilanciamento tra politica ed economia della visibilità" />
+            <span style="font-size: 0.8rem; font-weight: 700; color: var(--terracotta-600);">Economia della visibilit&agrave;</span>
+          </div>
+          <div id="visibilityReadout" style="font-size: 0.85rem; font-weight: 600; color: var(--ink-700);">
+            Equilibrio instabile: negoziazione costante delle attiviste (both/and)
+          </div>
+        </div>
+
+        <table class="editorial-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">Dimensione</th>
+              <th style="width: 39%;">Politica della visibilit&agrave;</th>
+              <th style="width: 39%;">Economia della visibilit&agrave;</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Riferimenti</strong></td>
+              <td class="col-politica">Hanisch (1969), Young (1997), Butler</td>
+              <td class="col-economia">Banet-Weiser (2018), Fraser (1995)</td>
+            </tr>
+            <tr>
+              <td><strong>Logica di rete</strong></td>
+              <td class="col-politica">Coalizioni e nuove cornici discorsive</td>
+              <td class="col-economia">Profitto algoritmico e consumo mediale</td>
+            </tr>
+            <tr>
+              <td><strong>Partecipazione</strong></td>
+              <td class="col-politica">Impegno collettivo trasformativo</td>
+              <td class="col-economia">Gesto espressivo effimero e red carpet</td>
+            </tr>
+            <tr>
+              <td><strong>Rischio su #MeToo</strong></td>
+              <td class="col-politica">Conflitto aperto e reazioni ostili</td>
+              <td class="col-economia">Mercificazione, recupero e bolle social</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEZIONE 02 BANNER (Slide 5 Middle) -->
+  <div class="section-banner" id="sezione-02">
+    <div class="container">
+      <span class="eyebrow">Sezione 02 &bull; Disegno della Ricerca</span>
+      <h2 class="section-banner-title">Domande di ricerca e metodi</h2>
+      <p class="section-banner-lead">
+        Come Clark-Parsons (2019) indaga le strategie delle attiviste nel campione di tweet #MeToo.
+      </p>
+      <div class="accent-rule" style="margin-bottom:0;"></div>
+    </div>
+  </div>
+
+  <!-- SEZIONE 02 CONTENT (Slides 5 bottom & 6) -->
+  <section class="section section-alt">
+    <div class="container">
+      <span class="eyebrow">Impostazione dello Studio Empirico</span>
+      <h2 class="section-title">Domande di ricerca e variabili</h2>
+
+      <div class="cards-grid-2" style="margin-bottom: 4rem;">
+        <div class="editorial-card">
+          <h3 style="font-family: var(--font-serif); font-size: 1.4rem; margin-bottom: 1rem;">Interrogativi originali</h3>
+          <p style="margin-bottom: 0.9rem;">
+            <strong>Domanda 1:</strong> Come le attiviste valutano opportunit&agrave; e sfide di #MeToo?
+          </p>
+          <p>
+            <strong>Domanda 2:</strong> Quali tattiche adottano per gestirne i punti deboli?
+          </p>
+        </div>
+
+        <div class="editorial-card" style="border-top: 4px solid var(--terracotta-600);">
+          <h3 style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--terracotta-600); margin-bottom: 1rem;">
+            Tre variabili osservate
+          </h3>
+          <p style="margin-bottom: 0.65rem;">
+            <strong>Opportunit&agrave;:</strong> Aggregazione di storie in protesta politica.
+          </p>
+          <p style="margin-bottom: 0.65rem;">
+            <strong>Limiti:</strong> Rischi personali, esclusioni e gesti simbolici.
+          </p>
+          <p>
+            <strong>Manutenzione:</strong> Pratiche correttive e cura dei partecipanti.
+          </p>
+        </div>
+      </div>
+
+      <!-- Annenberg Twitter Project Interactive Funnel (Slide 6 top) -->
+      <span class="eyebrow">Metodologia &bull; Annenberg Twitter Project</span>
+      <h2 class="section-title">Campione, sottocampioni e finestra</h2>
+      <p class="section-intro">
+        Clicca su ciascuno dei tre livelli di campionamento per esaminare la strategia empirica, i criteri di filtro e le tutele etiche adottate nello studio.
+      </p>
+
+      <div class="funnel-box" style="margin-bottom: 4rem;">
+        <div class="funnel-tier active" data-tier="macro">
+          <div class="funnel-tier-label">
+            <span>Campione macro &mdash; 1% Twitter Streaming API (15 ott 2017 &ndash; 15 gen 2018)</span>
+            <span style="color: var(--burgundy-700);">100% del corpus</span>
+          </div>
+          <div class="funnel-track">
+            <div class="funnel-bar macro">27.419 tweet unici</div>
+          </div>
+        </div>
+
+        <div class="funnel-tier" data-tier="sub2">
+          <div class="funnel-tier-label">
+            <span>Sottocampione 2 &mdash; Parole chiave critiche (celebrit&agrave;, donne di colore, Tarana)</span>
+            <span style="color: var(--burgundy-600);">~8,7% del corpus</span>
+          </div>
+          <div class="funnel-track">
+            <div class="funnel-bar sub2">~2.400 tweet mirati</div>
+          </div>
+        </div>
+
+        <div class="funnel-tier" data-tier="sub1">
+          <div class="funnel-tier-label">
+            <span>Sottocampione 1 &mdash; Meta-tweet riflessivi nelle prime 24 ore</span>
+            <span style="color: var(--terracotta-600);">~2,7% del corpus</span>
+          </div>
+          <div class="funnel-track">
+            <div class="funnel-bar sub1">737 meta-tweet</div>
+          </div>
+        </div>
+
+        <div class="funnel-inspector" id="funnelInspector">
+          <strong id="funnelTitle" style="color: var(--burgundy-700);">Campione macro (27.419 tweet unici &bull; 15 ott 2017 &ndash; 15 gen 2018)</strong>
+          <p id="funnelDesc" style="margin: 0.4rem 0 0; font-size: 0.93rem; color: var(--ink-700);">
+            Raccolto tramite l'1% della Twitter Streaming API nell'arco di tre mesi per catturare non solo lo scoppio iniziale ma anche i picchi multipli successivi (es. Golden Globes e dibattiti sull'intersezionalit&agrave;), escludendo i retweet puri.
+          </p>
+        </div>
+
+        <p style="margin: 1.25rem 0 0; font-size: 0.85rem; color: var(--ink-500); font-weight: 600;">
+          Tre mesi per i picchi multipli &bull; Codifica induttiva in 4 temi &bull; Etica AoIR (2012): pseudonimi e parafrasi.
+        </p>
+      </div>
+
+      <!-- Twitter e la misura dell'opinione (Slide 6 bottom) -->
+      <span class="eyebrow">Lente Teorica &bull; Metodologia e Opinione Pubblica</span>
+      <h2 class="section-title">Twitter e la misura dell'opinione</h2>
+
+      <div class="split-grid">
+        <div class="media-frame">
+          <img
+            src="https://img.magnific.com/premium-photo/hands-scroll-employee-with-phone-office-chatting-with-contact-social-media-message-typing-online-person-with-mobile-communication-network-texting-with-tech-business_590464-608266.jpg?semt=ais_hybrid&w=740&q=80"
+            alt="Mani che consultano i social media su smartphone"
+            loading="lazy"
+            onerror="this.closest('.media-frame').classList.add('is-fallback')"
+          />
+          <svg class="svg-fallback" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrazione smartphone e flussi di opinione pubblica su Twitter">
+            <rect width="600" height="380" fill="#221326" />
+            <circle cx="150" cy="190" r="160" fill="#581f45" opacity="0.35" />
+            <!-- Smartphone mockup -->
+            <rect x="195" y="38" width="210" height="304" rx="26" fill="#fcfaf7" stroke="#ddd3c5" stroke-width="6" />
+            <rect x="265" y="54" width="70" height="6" rx="3" fill="#ddd3c5" />
+            <!-- Feed cards inside phone -->
+            <rect x="215" y="78" width="170" height="58" rx="8" fill="#f3e8ef" />
+            <text x="227" y="100" fill="#581f45" font-family="sans-serif" font-size="11" font-weight="bold">Opinione Qualificata</text>
+            <text x="227" y="118" fill="#433a41" font-family="sans-serif" font-size="10">Giornalisti, studiosi, attiviste</text>
+            <rect x="215" y="148" width="170" height="58" rx="8" fill="#fbeae7" />
+            <text x="227" y="170" fill="#c84332" font-family="sans-serif" font-size="11" font-weight="bold">Meta-Tweet Riflessivi</text>
+            <text x="227" y="188" fill="#433a41" font-family="sans-serif" font-size="10">Autoriflessivit&agrave; in tempo reale</text>
+            <rect x="215" y="218" width="170" height="58" rx="8" fill="#f6f2ec" stroke="#ddd3c5" />
+            <text x="227" y="240" fill="#1e191d" font-family="sans-serif" font-size="11" font-weight="bold">Streaming API (1%)</text>
+            <text x="227" y="258" fill="#433a41" font-family="sans-serif" font-size="10">Oltre i sondaggi di Lazarsfeld</text>
+          </svg>
+          <div class="media-caption">
+            <span>Mani che consultano i social media su smartphone &bull; Misura digitale dell'opinione</span>
+            <span>Fonte: magnific.com</span>
+          </div>
+        </div>
+
+        <div class="genealogy-list">
+          <div class="ruled-point">
+            <strong>Piattaforma giornalistica:</strong> Twitter aggrega pubblici di nicchia orientati all'attualit&agrave;.
+          </div>
+          <div class="ruled-point">
+            <strong>Tipi di opinione:</strong> Incrocia opinione <em>qualificata, mediale e allargata</em>.
+          </div>
+          <div class="ruled-point">
+            <strong>Da Lazarsfeld alle API:</strong> Oltre i sondaggi statistici verso campioni digitali semi-casuali.
+          </div>
+          <div class="ruled-point">
+            <span class="highlight-terracotta">Forza dei meta-tweet:</span> Catturano l'autoriflessivit&agrave; diretta degli attivisti in tempo reale.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEZIONE 03 BANNER (Slide 7 Top) -->
+  <div class="section-banner" id="sezione-03">
+    <div class="container">
+      <span class="eyebrow">Sezione 03 &bull; Risultati Empirici</span>
+      <h2 class="section-banner-title">Opportunit&agrave;, rischi e manutenzione</h2>
+      <p class="section-banner-lead">
+        Come la teoria dei media spiega i successi, le vulnerabilit&agrave; e le strategie correttive di #MeToo.
+      </p>
+      <div class="accent-rule burgundy" style="margin-bottom:0;"></div>
+    </div>
+  </div>
+
+  <!-- SEZIONE 03 CONTENT (Slides 7, 8, 9 top) -->
+  <section class="section">
+    <div class="container">
+      <!-- Risultati I: Dal Me al Too (Slide 7 middle) -->
+      <div style="margin-bottom: 4.5rem;">
+        <span class="eyebrow">Risultati I &bull; Affordances + Lippmann e Pateman</span>
+        <h2 class="section-title">Dal &ldquo;Me&rdquo; individuale al &ldquo;Too&rdquo; collettivo</h2>
+        <div class="ruled-points terracotta" style="margin-top: 1.5rem;">
+          <div class="ruled-point">
+            <strong>Soglia accessibile:</strong> Due parole creano unione senza dettagliare il trauma.
+          </div>
+          <div class="ruled-point">
+            <strong>Vicinanza esperienziale (Lippmann):</strong> Amici e colleghi danno un volto concreto alle statistiche.
+          </div>
+          <div class="ruled-point">
+            <strong>Recupero di controllo:</strong> Il ruggito collettivo abbatte vergogna e colpevolizzazione.
+          </div>
+          <div class="ruled-point">
+            <span class="highlight-terracotta">Funzione educativa (Pateman):</span> Gli alleati uomini ripensano misoginia e comportamenti.
+          </div>
+        </div>
+      </div>
+
+      <!-- Risultati I-II: Spirale del Silenzio Interactive Simulator (Slide 7 bottom + Slide 8 top) -->
+      <div style="margin-bottom: 4.5rem;">
+        <span class="eyebrow">Risultati I&ndash;II &bull; Spirale del Silenzio (Noelle-Neumann)</span>
+        <h2 class="section-title">Rottura e ritorno della spirale</h2>
+        <p class="section-intro">
+          Interagisci con le tre fasi per simulare come la massa critica del <em>&ldquo;Too&rdquo;</em> spezzi l'isolamento descritto da Elisabeth Noelle-Neumann, ma anche come le molestie in rete e l'inerzia della piattaforma riattivino l'autocensura.
+        </p>
+
+        <div class="spiral-simulator">
+          <div class="spiral-steps-nav" role="tablist">
+            <button type="button" class="spiral-step-btn active" data-stage="0">
+              <span class="spiral-num">01</span>
+              <strong style="display:block; font-size:1.05rem; margin-bottom:0.35rem; color:var(--ink-900);">Silenzio sociale</strong>
+              <span style="font-size:0.88rem; color:var(--ink-500);">La paura dell'isolamento e dello stigma blocca le denunce.</span>
+            </button>
+
+            <button type="button" class="spiral-step-btn" data-stage="1">
+              <span class="spiral-num">02</span>
+              <strong style="display:block; font-size:1.05rem; margin-bottom:0.35rem; color:var(--ink-900);">Inversione virale</strong>
+              <span style="font-size:0.88rem; color:var(--ink-500);">La massa critica del &ldquo;Too&rdquo; muta il clima d'opinione percepito.</span>
+            </button>
+
+            <button type="button" class="spiral-step-btn" data-stage="2">
+              <span class="spiral-num">03</span>
+              <strong style="display:block; font-size:1.05rem; margin-bottom:0.35rem; color:var(--terracotta-600);">Ritorno della paura</strong>
+              <span style="font-size:0.88rem; color:var(--ink-500);">Molestie, aggressori in rete e inerzia di Twitter riattivano l'autocensura.</span>
+            </button>
+          </div>
+
+          <div class="spiral-viz-grid">
+            <div class="network-canvas-box">
+              <canvas id="spiralCanvas" width="420" height="250" style="max-width:100%; border-radius:10px; background:rgba(255,255,255,0.03);"></canvas>
+              <div class="network-legend">
+                <span><i class="legend-dot" style="background:#7a6f78;"></i>Voci silenziate / autocensura</span>
+                <span><i class="legend-dot" style="background:#eb6b58;"></i>Testimonianze attive (#MeToo)</span>
+                <span><i class="legend-dot" style="background:#f5b041;"></i>Molestie / backlash ostile</span>
+              </div>
+            </div>
+
+            <div>
+              <span class="eyebrow" id="spiralStageBadge" style="color:#eb6b58;">Fase 01 &bull; Prima della viralit&agrave;</span>
+              <h3 id="spiralStageTitle" style="font-family:var(--font-serif); font-size:1.55rem; margin-bottom:0.65rem; color:#fff;">
+                Isolamento atomizzato e timore dello stigma
+              </h3>
+              <p id="spiralStageText" style="font-size:0.93rem; color:rgba(255,255,255,0.82); margin-bottom:1.25rem;">
+                Secondo Noelle-Neumann, gli individui monitorano costantemente il clima d'opinione: percependo il trauma come tab&ugrave; privato o colpa individuale, le sopravvissute tacciono per evitare isolamento sociale e ritorsioni.
+              </p>
+
+              <div class="meter-row">
+                <div class="meter-label">
+                  <span>Visibilit&agrave; collettiva percepita</span>
+                  <span id="meterVisVal">14%</span>
+                </div>
+                <div class="meter-bar-bg">
+                  <div class="meter-bar-fill" id="meterVisBar" style="width:14%; background:#eb6b58;"></div>
+                </div>
+              </div>
+
+              <div class="meter-row">
+                <div class="meter-label">
+                  <span>Pressione all'autocensura / Rischio ostile</span>
+                  <span id="meterFearVal">84%</span>
+                </div>
+                <div class="meter-bar-bg">
+                  <div class="meter-bar-fill" id="meterFearBar" style="width:84%; background:#938790;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Risultati II: Vittima ideale, capitali e framing (Slide 8 middle) -->
+      <div class="split-grid" style="margin-bottom: 4.5rem;">
+        <div>
+          <span class="eyebrow">Risultati II &bull; Bourdieu, Framing e Opinion Leader</span>
+          <h2 class="section-title">Vittima ideale, capitali e framing</h2>
+          <div class="genealogy-list" style="margin-top: 1.5rem;">
+            <div class="ruled-point">
+              <strong>Capitali (Bourdieu):</strong> Capitale simbolico ed economico decide chi ottiene ascolto.
+            </div>
+            <div class="ruled-point">
+              <strong>Imprenditori cognitivi:</strong> I media rifrangono #MeToo attorno ai casi di Hollywood.
+            </div>
+            <div class="ruled-point">
+              <span class="highlight-terracotta">Vittima ideale:</span> Donne bianche e benestanti oscurano lavoratrici, donne nere e LGBTQ+.
+            </div>
+            <div class="ruled-point">
+              <strong>Effetto influencer:</strong> Celebrit&agrave; amplificano il tema ma rischiano gesti vuoti.
+            </div>
+          </div>
+        </div>
+
+        <div class="media-frame">
+          <img
+            src="https://img.magnific.com/premium-photo/diverse-group-people-standing-together-arms-linked-facing-away-unity-diversity-this-group-photo-emphasizing-togetherness-support-diverse-people-standing-together-as-community_53876-1121050.jpg?semt=ais_hybrid&w=740&q=80"
+            alt="Gruppo eterogeneo di persone abbracciate in segno di solidarietà intersezionale"
+            loading="lazy"
+            onerror="this.closest('.media-frame').classList.add('is-fallback')"
+          />
+          <svg class="svg-fallback" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrazione solidarietà intersezionale">
+            <rect width="600" height="380" fill="#f6f2ec" />
+            <circle cx="300" cy="160" r="120" fill="#f3e8ef" />
+            <!-- Stylized linked figures -->
+            <circle cx="150" cy="145" r="24" fill="#581f45" />
+            <rect x="124" y="178" width="52" height="125" rx="20" fill="#581f45" />
+            <circle cx="250" cy="138" r="24" fill="#c84332" />
+            <rect x="224" y="172" width="52" height="131" rx="20" fill="#c84332" />
+            <circle cx="350" cy="138" r="24" fill="#371836" />
+            <rect x="324" y="172" width="52" height="131" rx="20" fill="#371836" />
+            <circle cx="450" cy="145" r="24" fill="#8f355d" />
+            <rect x="424" y="178" width="52" height="125" rx="20" fill="#8f355d" />
+            <!-- Linked arms arc -->
+            <path d="M135 215 Q300 245 465 215" fill="none" stroke="#fcfaf7" stroke-width="10" stroke-linecap="round" />
+            <text x="300" y="345" text-anchor="middle" fill="#581f45" font-family="Georgia, serif" font-size="18" font-weight="bold">Oltre la &ldquo;vittima ideale&rdquo;: coalizioni intersezionali</text>
+          </svg>
+          <div class="media-caption">
+            <span>Intersezionalit&agrave; e asimmetrie di capitale simbolico nella visibilit&agrave;</span>
+            <span>Fonte: magnific.com</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Risultati III + Contro-framing (Slide 8 bottom + Slide 9 top) -->
+      <span class="eyebrow">Risultati III &bull; Strategie Correttive &amp; Contro-Framing</span>
+      <h2 class="section-title">Quattro pratiche di manutenzione: come #MeToo corregge le proprie crepe</h2>
+      <p class="section-intro">
+        Clicca su una delle quattro pratiche correttive per evidenziare nella matrice sottostante il concetto teorico corrispondente e l'effetto trasformativo sulla campagna.
+      </p>
+
+      <div class="cards-grid-4" id="maintenanceCards" style="margin-bottom: 1.75rem;">
+        <div class="editorial-card maintenance-card active" data-maint="0">
+          <span class="card-tag">Pratica 01</span>
+          <h4>Cura emotiva</h4>
+          <p>Supporto emotivo senza obblighi.</p>
+        </div>
+        <div class="editorial-card maintenance-card" data-maint="1">
+          <span class="card-tag">Pratica 02</span>
+          <h4>Responsabilit&agrave;</h4>
+          <p>Hashtag <code>#ididnt</code> interpella gli uomini.</p>
+        </div>
+        <div class="editorial-card maintenance-card" data-maint="2">
+          <span class="card-tag">Pratica 03</span>
+          <h4>Intersezionalit&agrave;</h4>
+          <p>Rivendica l'eredit&agrave; di Tarana Burke.</p>
+        </div>
+        <div class="editorial-card maintenance-card" data-maint="3">
+          <span class="card-tag">Pratica 04</span>
+          <h4>Azione concreta</h4>
+          <p>Piani quotidiani oltre il tweet.</p>
+        </div>
+      </div>
+
+      <div class="editorial-table-wrap">
+        <table class="editorial-table" id="maintenanceTable">
+          <thead>
+            <tr>
+              <th style="width: 28%;">Pratica in #MeToo</th>
+              <th style="width: 34%;">Concetto teorico</th>
+              <th style="width: 38%;">Effetto nella campagna</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row-highlighted" data-maint-row="0">
+              <td><strong>Cura e numeri d'aiuto</strong></td>
+              <td>Organizzazione reticolare informale</td>
+              <td>Tutela i sopravvissuti senza vertici rigidi</td>
+            </tr>
+            <tr data-maint-row="1">
+              <td><strong>Hashtag #ididnt</strong></td>
+              <td>Funzione conativa (Jakobson)</td>
+              <td>Sposta l'onere sugli alleati e aggressori</td>
+            </tr>
+            <tr data-maint-row="2">
+              <td><strong>Difesa di Tarana Burke</strong></td>
+              <td>Contro-imprenditoria cognitiva</td>
+              <td>Corregge il framing giornalistico parziale</td>
+            </tr>
+            <tr data-maint-row="3">
+              <td><strong>Risposte a &ldquo;e adesso?&rdquo;</strong></td>
+              <td>Ponte verso la volont&agrave; (Urbinati)</td>
+              <td>Contrasta lo slacktivism puramente simbolico</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- BILANCIO & VALUTAZIONE CRITICA PERSONALE (Slides 9 bottom & 10) -->
+  <section class="section section-alt" id="valutazione-critica">
+    <div class="container">
+      <!-- Bilancio metodologico (Slide 9 bottom) -->
+      <span class="eyebrow">Bilancio del Saggio di Clark-Parsons (2019)</span>
+      <h2 class="section-title">Conclusioni e bilancio metodologico</h2>
+
+      <div class="cards-grid-2" style="margin-bottom: 4.5rem;">
+        <div class="editorial-card" style="border-top: 4px solid var(--burgundy-700);">
+          <h3 style="font-family: var(--font-serif); font-size: 1.45rem; margin-bottom: 1rem;">
+            Conclusioni e punti di forza
+          </h3>
+          <p style="margin-bottom: 0.75rem;">
+            <strong>Pratica riflessiva:</strong> Le attiviste negoziano tra valori e piattaforme.
+          </p>
+          <p style="margin-bottom: 0.75rem;">
+            <strong>Supera il dualismo:</strong> Evita lo sguardo binario tra ottimismo e pessimismo.
+          </p>
+          <p>
+            <strong>Rigore etico:</strong> Protegge i testimoni con pseudonimi e parafrasi (AoIR).
+          </p>
+        </div>
+
+        <div class="editorial-card" style="border-top: 4px solid var(--terracotta-600);">
+          <h3 style="font-family: var(--font-serif); font-size: 1.45rem; color: var(--terracotta-600); margin-bottom: 1rem;">
+            Limiti empirici della ricerca
+          </h3>
+          <p style="margin-bottom: 0.75rem;">
+            <strong>Campione parziale:</strong> Limitato all'1% della Twitter Streaming API.
+          </p>
+          <p style="margin-bottom: 0.75rem;">
+            <strong>Singola piattaforma:</strong> Esclude Facebook, Instagram e spazi ibridi.
+          </p>
+          <p>
+            <strong>Senza dati offline:</strong> Non misura l'impatto istituzionale nel lungo periodo.
+          </p>
+        </div>
+      </div>
+
+      <!-- Valutazione Critica Personale I (Slide 10 top) -->
+      <div style="margin-bottom: 4.5rem;">
+        <span class="eyebrow">Valutazione Critica Personale I</span>
+        <h2 class="section-title">Ridondanza e struttura del saggio</h2>
+        <div class="ruled-points terracotta" style="margin-top: 1.5rem;">
+          <div class="ruled-point">
+            <strong>Ripetitivit&agrave; argomentativa:</strong> Reitera informazioni gi&agrave; esposte senza nuovi esempi informativi.
+          </div>
+          <div class="ruled-point">
+            <strong>Lettura scontata:</strong> L'analisi perde ritmo tornando spesso sugli stessi snodi.
+          </div>
+          <div class="ruled-point">
+            <strong>Struttura dispersiva:</strong> I concetti chiave richiedevano una trattazione pi&ugrave; lineare.
+          </div>
+          <div class="ruled-point">
+            <span class="highlight-terracotta">Il caso dello slacktivism:</span> Introdotto all'inizio, assente nel corpo, ripreso solo nel finale.
+          </div>
+        </div>
+      </div>
+
+      <!-- Valutazione Critica Personale II: Urbinati e algoritmi (Slide 10 bottom) -->
+      <span class="eyebrow">Valutazione Critica Personale II &bull; Urbinati e Algoritmi</span>
+      <h2 class="section-title">#MeToo oltre i confini della bolla</h2>
+
+      <blockquote class="pull-quote">
+        &laquo;Come produrre un cambiamento davvero tangibile senza coinvolgere chi vive fuori dai social media?&raquo;
+      </blockquote>
+
+      <div class="cards-grid-3">
+        <div class="editorial-card">
+          <h3>Divario promesse/esiti</h3>
+          <p>Risultati concreti lontani dagli obiettivi iniziali.</p>
+        </div>
+        <div class="editorial-card">
+          <h3>Memoria labile oggi</h3>
+          <p>Tracce deboli nella vita quotidiana odierna.</p>
+        </div>
+        <div class="editorial-card">
+          <h3>Diarchia incompiuta</h3>
+          <p>L'opinione resta nella bolla senza diventare volont&agrave;.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Urbinati Diarchy Diagram -->
+      <div class="diarchia-diagram">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:1.25rem;">
+          <strong style="color:var(--burgundy-700);">Modello della Democrazia Rappresentativa come Diarchia (Nadia Urbinati):</strong>
+          <button type="button" class="timeline-tab" id="bridgeToggleBtn">Simula costruzione di ponti fuori dalla bolla</button>
+        </div>
+        <div class="diarchia-nodes">
+          <div class="diarchia-sphere opinion">
+            <span class="card-tag">Polo 1 &bull; Opinione</span>
+            <h4 style="color:var(--burgundy-700); margin-bottom:0.4rem;">Sfera dell'Opinione in Rete</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--ink-700);">
+              Hashtag, meta-tweet, visibilit&agrave; mediatica ed empatia virale, ma filtrata da algoritmi e camere dell'eco.
+            </p>
+          </div>
+
+          <div class="diarchia-gap" id="diarchiaBridgeStatus">
+            &#9888; Frattura Algoritmica<br />
+            <span style="font-weight:500; font-size:0.75rem;">Diarchia incompiuta</span>
+          </div>
+
+          <div class="diarchia-sphere will" id="diarchiaWillBox">
+            <span class="card-tag" style="background:var(--terracotta-100); color:var(--terracotta-600);">Polo 2 &bull; Volont&agrave;</span>
+            <h4 style="color:var(--terracotta-600); margin-bottom:0.4rem;">Sfera della Volont&agrave; &amp; Fuori-Rete</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--ink-700);">
+              Riforme legislative, tutele sindacali sul lavoro, mutamento culturale duraturo per chi non abita i social media.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCUSSIONE FINALE IN AULA (Slide 11) -->
+  <section class="discussion-section" id="discussione-finale">
+    <div class="container">
+      <div class="discussion-header">
+        <span class="eyebrow" style="color:#eb6b58;">Discussione Finale in Aula</span>
+        <h2 class="section-title">Tre spunti per il confronto</h2>
+        <p style="color:rgba(255,255,255,0.78); margin-top:0.5rem;">
+          Usa i cursori per posizionare il dibattito d'aula, consulta le bussole teoriche collegate al saggio e annota le riflessioni emerse nel seminario.
+        </p>
+        <div class="accent-rule"></div>
+      </div>
+
+      <div class="debate-prompts-list">
+        <!-- Spunto 1 -->
+        <div class="debate-prompt-card" data-prompt-id="1">
+          <div class="prompt-question">
+            <span class="prompt-num">1.</span>
+            <span>#MeToo ha costruito una politica della visibilit&agrave; o &egrave; rimasto nell'economia dei like?</span>
+          </div>
+
+          <div class="stance-bar">
+            <div class="stance-ends">
+              <span>Prevale la Politica della Visibilit&agrave; (Young, Butler)</span>
+              <span id="stanceLabel1" style="color:#eb8c7e; font-weight:600;">Posizione aula: 50% / 50%</span>
+              <span>Prevale l'Economia della Visibilit&agrave; (Banet-Weiser)</span>
+            </div>
+            <input type="range" class="stance-slider" data-stance="1" min="0" max="100" value="50" aria-label="Posizione dibattito spunto 1" />
+          </div>
+
+          <div class="prompt-controls">
+            <button type="button" class="btn-utility hint-toggle-btn" data-hint="1">Mostra riferimenti teorici</button>
+          </div>
+          <div class="theory-hint-box" id="hintBox1">
+            <strong>Chiavi di lettura dal seminario:</strong> Da un lato l'<em>attivismo discorsivo</em> (Young) e la parola performativa (Butler) hanno rotto la spirale del silenzio; dall'altro l'architettura commerciale delle piattaforme (Banet-Weiser, 2018; Fraser, 1995) rischia di mercificare la protesta in gesti effimeri da red carpet. Clark-Parsons propone una lettura <em>both/and</em>: le attiviste abitano questa contraddizione attraverso pratiche riflessive di manutenzione.
+          </div>
+          <textarea class="seminar-notes-input" data-note="1" placeholder="Appunti dal dibattito in aula sullo spunto 1..."></textarea>
+        </div>
+
+        <!-- Spunto 2 -->
+        <div class="debate-prompt-card" data-prompt-id="2">
+          <div class="prompt-question">
+            <span class="prompt-num">2.</span>
+            <span>Come ridurre il peso dei capitali simbolici e delle celebrit&agrave; nei movimenti digitali?</span>
+          </div>
+
+          <div class="stance-bar">
+            <div class="stance-ends">
+              <span>Le celebrit&agrave; sono indispensabili amplificatori</span>
+              <span id="stanceLabel2" style="color:#eb8c7e; font-weight:600;">Posizione aula: 50% / 50%</span>
+              <span>Decentrare verso reti dal basso e intersezionali</span>
+            </div>
+            <input type="range" class="stance-slider" data-stance="2" min="0" max="100" value="50" aria-label="Posizione dibattito spunto 2" />
+          </div>
+
+          <div class="prompt-controls">
+            <button type="button" class="btn-utility hint-toggle-btn" data-hint="2">Mostra riferimenti teorici</button>
+          </div>
+          <div class="theory-hint-box" id="hintBox2">
+            <strong>Chiavi di lettura dal seminario:</strong> Bourdieu mostra come capitale simbolico ed economico determinino chi viene ascoltato, mentre gli <em>imprenditori cognitivi</em> mediali costruiscono la &ldquo;vittima ideale&rdquo; (bianca, celebre, benestante). La pratica correttiva individuata nel Sottocampione 2 &egrave; la <em>contro-imprenditoria cognitiva</em>: rimettere al centro Tarana Burke (2006), le lavoratrici precarie, le donne nere e le soggettivit&agrave; LGBTQ+.
+          </div>
+          <textarea class="seminar-notes-input" data-note="2" placeholder="Appunti dal dibattito in aula sullo spunto 2..."></textarea>
+        </div>
+
+        <!-- Spunto 3 -->
+        <div class="debate-prompt-card" data-prompt-id="3">
+          <div class="prompt-question">
+            <span class="prompt-num">3.</span>
+            <span>Quali ponti servono per portare l'opinione fuori dalla bolla verso riforme concrete?</span>
+          </div>
+
+          <div class="stance-bar">
+            <div class="stance-ends">
+              <span>Mutamento culturale / micro-conversazioni (Pateman)</span>
+              <span id="stanceLabel3" style="color:#eb8c7e; font-weight:600;">Posizione aula: 50% / 50%</span>
+              <span>Organizzazione offline, sindacale e legislativa (Urbinati)</span>
+            </div>
+            <input type="range" class="stance-slider" data-stance="3" min="0" max="100" value="50" aria-label="Posizione dibattito spunto 3" />
+          </div>
+
+          <div class="prompt-controls">
+            <button type="button" class="btn-utility hint-toggle-btn" data-hint="3">Mostra riferimenti teorici</button>
+          </div>
+          <div class="theory-hint-box" id="hintBox3">
+            <strong>Chiavi di lettura dal seminario:</strong> Nella <em>diarchia</em> di Nadia Urbinati, la democrazia richiede comunicazione tra <em>opinione</em> e <em>volont&agrave;</em> decisionale. Senza radicamento offline, tutele nei luoghi di lavoro e coinvolgimento di chi vive fuori dai social media, il movimento rischia una <em>diarchia incompiuta</em> e una memoria collettiva labile.
+          </div>
+          <textarea class="seminar-notes-input" data-note="3" placeholder="Appunti dal dibattito in aula sullo spunto 3..."></textarea>
+        </div>
+      </div>
+
+      <div class="discussion-actions-footer">
+        <button type="button" class="btn-primary-accent" id="exportNotesBtn">
+          Scarica Sintesi &amp; Appunti del Seminario (.md)
+        </button>
+        <button type="button" class="btn-utility" id="resetDebateBtn">
+          Reimposta cursori e note
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & IMAGE SOURCES (Slide 11 bottom) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:1.5rem; margin-bottom:1.5rem;">
+        <div>
+          <strong style="color:#fff;">#MeToo e visibilit&agrave; femminista in rete</strong><br />
+          <span>Seminario di Sociologia dei Media basato su Rosemary Clark-Parsons (2019)</span>
+        </div>
+        <div>
+          <a href="#top" style="color:#eb8c7e;">&uarr; Torna all'inizio</a>
+        </div>
+      </div>
+
+      <details class="sources-details">
+        <summary>Fonti iconografiche del documento originale (Image Sources)</summary>
+        <ul class="sources-list">
+          <li>1. thewalrus.ca &mdash; <a href="https://walrus-assets.s3.amazonaws.com/img/20180122111453/WEB_WomensMarch_Cockburn_ART-1.jpg" target="_blank" rel="noopener noreferrer">WEB_WomensMarch_Cockburn_ART-1.jpg</a></li>
+          <li>2. etsy.com &mdash; <a href="https://i.etsystatic.com/49584425/r/il/a6b42b/6615986154/il_fullxfull.6615986154_bjeb.jpg" target="_blank" rel="noopener noreferrer">il_fullxfull.6615986154_bjeb.jpg</a></li>
+          <li>3. magnific.com &mdash; <a href="https://img.magnific.com/premium-photo/hands-scroll-employee-with-phone-office-chatting-with-contact-social-media-message-typing-online-person-with-mobile-communication-network-texting-with-tech-business_590464-608266.jpg?semt=ais_hybrid&w=740&q=80" target="_blank" rel="noopener noreferrer">hands-scroll-employee-with-phone-office-chatting...</a></li>
+          <li>4. magnific.com &mdash; <a href="https://img.magnific.com/premium-photo/diverse-group-people-standing-together-arms-linked-facing-away-unity-diversity-this-group-photo-emphasizing-togetherness-support-diverse-people-standing-together-as-community_53876-1121050.jpg?semt=ais_hybrid&w=740&q=80" target="_blank" rel="noopener noreferrer">diverse-group-people-standing-together-arms-linked...</a></li>
+        </ul>
+      </details>
+    </div>
+  </footer>
+
+  <!-- GLOSSARY / SCHOLARS DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="glossary-drawer" id="glossaryDrawer" aria-label="Mappa degli autori e dei concetti teorici">
+    <div class="drawer-header">
+      <div>
+        <strong style="font-size:1.05rem;">Autori &amp; Lenti Teoriche</strong>
+        <div style="font-size:0.75rem; color:rgba(255,255,255,0.68);">Tutti i riferimenti del seminario</div>
+      </div>
+      <button type="button" class="btn-utility" id="glossaryCloseBtn">Chiudi &times;</button>
+    </div>
+    <div class="drawer-search-box">
+      <input type="search" id="scholarSearchInput" class="drawer-search-input" placeholder="Cerca autore o concetto (es. Butler, Urbinati, Jakobson...)" />
+    </div>
+    <div class="drawer-body" id="scholarListContainer"></div>
+  </aside>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
