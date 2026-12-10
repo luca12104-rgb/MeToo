@@ -1498,7 +1498,305 @@ a:hover {
   font-weight: 600;
 }
 
+/* Primary-Source Citation Card (Hero) */
+.paper-citation-card {
+  margin-top: 1.75rem;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 4px solid #eb6b58;
+  border-radius: var(--radius-md);
+  padding: 1rem 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.88rem;
+}
+
+.paper-citation-card summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.paper-citation-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.citation-toggle-hint {
+  font-size: 0.76rem;
+  color: #eb8c7e;
+  font-weight: 600;
+  background: rgba(200, 67, 50, 0.22);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid rgba(235, 107, 88, 0.4);
+}
+
+.citation-grid {
+  margin-top: 0.95rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.85rem 1.25rem;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.citation-grid strong {
+  color: #fff;
+}
+
+.citation-grid a {
+  color: #f39c8e;
+  text-decoration: underline;
+}
+
+/* Predecessor Hashtag Chips */
+.hashtag-strip {
+  margin-top: 1.35rem;
+  padding-top: 1.15rem;
+  border-top: 1px dashed var(--cream-300);
+}
+
+.hashtag-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.hashtag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--cream-100);
+  border: 1px solid var(--cream-300);
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.78rem;
+  color: var(--ink-700);
+}
+
+.hashtag-chip code {
+  font-family: var(--font-mono);
+  color: var(--burgundy-700);
+  font-weight: 600;
+}
+
+/* Clean Editorial Accordions for Deep Academic Details */
+.editorial-accordion-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.35rem;
+}
+
+.editorial-accordion {
+  background: #fff;
+  border: 1px solid var(--cream-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.editorial-accordion summary {
+  cursor: pointer;
+  padding: 0.95rem 1.25rem;
+  font-weight: 700;
+  font-size: 0.93rem;
+  color: var(--burgundy-700);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  list-style: none;
+  transition: background-color var(--transition);
+}
+
+.editorial-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.editorial-accordion summary::after {
+  content: '+';
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--terracotta-600);
+  flex-shrink: 0;
+}
+
+.editorial-accordion[open] summary {
+  background: var(--cream-50);
+  border-bottom: 1px solid var(--cream-200);
+}
+
+.editorial-accordion[open] summary::after {
+  content: '−';
+}
+
+.editorial-accordion-body {
+  padding: 1.1rem 1.25rem;
+  font-size: 0.91rem;
+  color: var(--ink-700);
+}
+
+/* Authentic Sample Tweet Evidence Drawers / Tabs */
+.tweet-evidence-box {
+  margin-top: 1.65rem;
+  background: #fff;
+  border: 1px solid var(--cream-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.tweet-evidence-header {
+  background: var(--plum-950);
+  color: #fff;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.tweet-evidence-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tweet-tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--cream-100);
+  border-bottom: 1px solid var(--cream-200);
+}
+
+.tweet-tab-btn {
+  background: #fff;
+  border: 1px solid var(--cream-300);
+  color: var(--ink-700);
+  border-radius: 999px;
+  padding: 0.32rem 0.8rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.tweet-tab-btn:hover {
+  border-color: var(--burgundy-700);
+  color: var(--burgundy-700);
+}
+
+.tweet-tab-btn.active {
+  background: var(--burgundy-700);
+  border-color: var(--burgundy-700);
+  color: #fff;
+}
+
+.tweet-tab-panel {
+  display: none;
+  padding: 1.15rem 1.25rem;
+  gap: 0.85rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.tweet-tab-panel.active {
+  display: grid;
+}
+
+.tweet-quote {
+  background: var(--cream-50);
+  border: 1px solid var(--cream-200);
+  border-left: 3px solid var(--terracotta-600);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  font-size: 0.86rem;
+}
+
+.tweet-handle {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--burgundy-700);
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.tweet-date {
+  color: var(--ink-400);
+  font-weight: 500;
+}
+
+.tweet-en {
+  font-style: italic;
+  color: var(--ink-900);
+  margin-bottom: 0.3rem;
+  line-height: 1.5;
+}
+
+.tweet-it {
+  font-size: 0.8rem;
+  color: var(--ink-500);
+  line-height: 1.45;
+}
+
+/* 5-Column Grid for the 5 Maintenance Practices */
+.cards-grid-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.95rem;
+}
+
+/* Didactic Disclaimer & Qualitative Badges for Spiral Simulator */
+.sim-disclaimer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--amber-100);
+  color: var(--amber-600);
+  border: 1px solid rgba(184, 110, 20, 0.3);
+  border-radius: 999px;
+  padding: 0.32rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 1.15rem;
+}
+
+.qual-level-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
 /* Responsive Media Queries */
+@media (max-width: 1120px) {
+  .cards-grid-5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 @media (max-width: 960px) {
   .split-grid,
   .spiral-viz-grid,
@@ -1507,7 +1805,8 @@ a:hover {
     grid-template-columns: 1fr;
   }
 
-  .cards-grid-4 {
+  .cards-grid-4,
+  .cards-grid-5 {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1519,7 +1818,8 @@ a:hover {
 
 @media (max-width: 640px) {
   .cards-grid-2,
-  .cards-grid-4 {
+  .cards-grid-4,
+  .cards-grid-5 {
     grid-template-columns: 1fr;
   }
 

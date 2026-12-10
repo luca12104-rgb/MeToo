@@ -1,5 +1,7 @@
 /* ==========================================================================
    #MeToo e visibilità femminista in rete — Interactive Seminar Logic
+   Fact-checked & enriched against Rosemary Clark-Parsons (2019),
+   Feminist Media Studies, DOI: 10.1080/14680777.2019.1628797
    ========================================================================== */
 
 (function () {
@@ -18,9 +20,7 @@
     set(key, val) {
       try {
         window.localStorage.setItem(key, val);
-      } catch (_) {
-        // Ignore storage quota / privacy mode errors
-      }
+      } catch (_) {}
     },
     remove(key) {
       try {
@@ -98,7 +98,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     4. Animated 109.451 Tweet Counter + Multi-Peak Chart
+     4. Animated 109.451 Tweet Counter + Multi-Peak Chart (Wang & Zheng, 2014)
      ------------------------------------------------------------------------ */
   const tweetCounter = document.getElementById('tweetCounter');
   if (tweetCounter && 'IntersectionObserver' in window) {
@@ -132,20 +132,20 @@
 
   const peakData = [
     {
-      title: "Picco 1 — 15-16 Ottobre 2017: L'innesco virale (109.451 tweet in 24h)",
-      desc: "Il tweet di Alyssa Milano post-Weinstein produce 109.451 tweet con #MeToo nelle prime 24 ore (Main, 2017) e oltre 12 milioni di interazioni su Facebook. Da questa finestra iniziale Clark-Parsons estrae i 737 meta-tweet riflessivi (Sottocampione 1)."
+      title: 'Picco 1 — 15–16 Ottobre 2017: Caso Weinstein, esplosione virale e 737 meta-tweet',
+      desc: "L'appello di Alyssa Milano genera 109.451 tweet in 24 ore (Main, 2017) e oltre 12 milioni di post e commenti su Facebook nelle prime 24 ore (Park, 2017), espandendosi presto a 85 Paesi con 1,7 milioni di tweet (Park, 2017). Da questa finestra iniziale Clark-Parsons identifica manualmente i 737 meta-tweet riflessivi (Sottocampione 1)."
     },
     {
-      title: "Picco 2 — Novembre 2017: Allargamento oltre Hollywood e istituzioni",
-      desc: "Nuove denunce investono redazioni giornalistiche, università e politica. Il discorso in rete inizia a interrogarsi sulle asimmetrie di classe e su chi può permettersi il rischio lavorativo di denunciare."
+      title: 'Picco 2 — Novembre 2017: Nuove accuse/editoriali (es. Matt Lauer / NBC) e critiche intersezionali',
+      desc: "Mentre nuove accuse investono i media (come il licenziamento di Matt Lauer alla NBC analizzato da St. Félix Doreen, 2017), le attiviste di colore (@chisuleyman, @Karnythia) denunciano che il movimento è decollato solo quando hanno parlato donne bianche benestanti."
     },
     {
-      title: "Picco 3 — Dicembre 2017: 'The Silence Breakers' (TIME) e contro-framing",
-      desc: "La copertina del TIME riaccende la conversazione globale. Parallelamente, le attiviste intensificano la difesa del lavoro originario di Tarana Burke (2006) contro l'oscuramento delle donne di colore."
+      title: "Picco 3 — Dicembre 2017: Framing mediatico, lavoratrici a basso salario e oscuramento di Tarana Burke",
+      desc: "Crescono gli interventi critici sul divario tra celebrità e lavoratrici a basso salario (Lockhart, 2017; Faludi, 2017), le accuse conservatrici di 'witch hunt' (Magness, 2017), la difesa dell'eredità di Tarana Burke (@VenkaylaH, @FwdTogether) e il richiamo di @arrenjj alla diffusione trasversale degli abusi."
     },
     {
-      title: "Picco 4 — Gennaio 2018: Golden Globes, Time's Up e tensione sull'economia dei like",
-      desc: "Gli abiti neri sul red carpet amplificano enormemente la visibilità mediale ma scatenano anche la riflessione critica delle attiviste sul rischio di gesti simbolici d'élite e mercificazione della protesta."
+      title: 'Picco 4 — 7–11 Gennaio 2018: Red carpet dei Golden Globes (abiti neri) e solidarietà performativa',
+      desc: "La protesta degli abiti neri e delle spille ai Golden Globes (North, 2018; Hess, 2018) riaccende la viralità ma scatena la critica delle attiviste contro i gesti simbolici d'élite privi di azioni concrete (@arjunsetti82, @KellyIceSkates, @isaakvall, @DaniCaprielle)."
     }
   ];
 
@@ -199,7 +199,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     6. Literature Debate Switcher (Optimists vs Pessimists vs Butler)
+     6. Literature Debate Switcher (Optimists vs Pessimists vs Butler/Couldry)
      ------------------------------------------------------------------------ */
   const poleBtns = document.querySelectorAll('.pole-btn');
   const panelOptimist = document.getElementById('panelOptimist');
@@ -242,13 +242,13 @@
       economiaCells.forEach((cell) => cell.classList.toggle('emphasized', val > 62));
 
       if (val < 38) {
-        visReadout.textContent = 'Focus Politica della visibilità: coalizioni, rottura del silenzio e conflitto trasformativo (Young, Butler)';
+        visReadout.textContent = 'Focus Politica della visibilità: attivismo discorsivo, coalizioni e conflitto trasformativo (S. Young, Butler, Alexander)';
         visReadout.style.color = 'var(--burgundy-700)';
       } else if (val > 62) {
-        visReadout.textContent = 'Focus Economia della visibilità: metriche algoritmiche, mercificazione ed effetto red carpet (Banet-Weiser)';
+        visReadout.textContent = 'Focus Economia della visibilità: mercificazione, recupero e depoliticizzazione (Banet-Weiser, Fraser)';
         visReadout.style.color = 'var(--terracotta-600)';
       } else {
-        visReadout.textContent = 'Equilibrio instabile: negoziazione costante delle attiviste tra valori politici e logiche di piattaforma (both/and)';
+        visReadout.textContent = 'Equilibrio instabile: negoziazione costante delle attiviste tra valori politici e vincoli sociotecnici (both/and)';
         visReadout.style.color = 'var(--ink-700)';
       }
     });
@@ -259,16 +259,16 @@
      ------------------------------------------------------------------------ */
   const funnelInfo = {
     macro: {
-      title: 'Campione macro (27.419 tweet unici • 15 ott 2017 – 15 gen 2018)',
-      desc: "Raccolto tramite l'1% della Twitter Streaming API nell'arco di tre mesi per catturare i picchi multipli della mobilitazione, filtrando i soli tweet originali in lingua inglese contenenti #MeToo."
+      title: 'Campione macro (27.419 tweet unici • 15 ott 2017 – 15 gen 2018, esclusi duplicati e retweet)',
+      desc: "Estratto dall'archivio dell'Annenberg Twitter Project (attivo dal 2012 tramite campionamento semi-casuale gratuito ~1% della Twitter Streaming API, distinto dalla Firehose a pagamento) lungo tre mesi per catturare il modello a picchi multipli (Wang & Zheng, 2014), escludendo sia i duplicati che i retweet."
     },
     sub2: {
-      title: 'Sottocampione 2 (~2.400 tweet mirati • Parole chiave critiche)',
-      desc: "Estratto dal campione macro cercando parole chiave legate alle fratture del movimento (celebrità, donne di colore, Tarana Burke, esclusione) per studiare i limiti di #MeToo e il contro-framing intersezionale."
+      title: 'Sottocampione 2 (~2.400 tweet mirati • Parole chiave critiche • Sovrapposizione parziale con Sub 1)',
+      desc: "Generato cercando nel campione principale parole chiave legate alle controversie della campagna (tra cui 'celebrities', 'women of color', 'white women', 'Tarana'). Alcuni tweet si sovrappongono parzialmente al Sottocampione 1; l'obiettivo è mappare le risposte femministe alle lotte rappresentazionali."
     },
     sub1: {
-      title: 'Sottocampione 1 (737 meta-tweet riflessivi • Prime 24 ore)',
-      desc: "Tweet pubblicati il 15-16 ottobre 2017 in cui i partecipanti riflettono esplicitamente sul significato e sul funzionamento stesso dell'hashtag #MeToo mentre l'evento virale è in corso."
+      title: 'Sottocampione 1 (737 meta-tweet riflessivi • Prime 24 ore • Sovrapposizione parziale con Sub 2)',
+      desc: "Identificati manualmente nel primo giorno virale: tweet che commentano la campagna, interpellano partecipanti/lettori o riflettono sull'esperienza di partecipazione. Metà sono stati codificati induttivamente per costruire le 4 categorie analitiche (Miles, Huberman & Saldaña, 2013)."
     }
   };
 
@@ -288,7 +288,24 @@
   });
 
   /* ------------------------------------------------------------------------
-     9. Noelle-Neumann Spiral of Silence Canvas Network Simulator
+     9. Authentic Sample Tweet Tabs (Results I & Results II)
+     ------------------------------------------------------------------------ */
+  const tweetTabBtns = document.querySelectorAll('.tweet-tab-btn[data-tgroup]');
+  tweetTabBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const group = btn.dataset.tgroup;
+      const targetTab = btn.dataset.ttab;
+      document.querySelectorAll(`.tweet-tab-btn[data-tgroup="${group}"]`).forEach((b) => {
+        b.classList.toggle('active', b === btn);
+      });
+      document.querySelectorAll(`.tweet-tab-panel[data-tgroup="${group}"]`).forEach((panel) => {
+        panel.classList.toggle('active', panel.dataset.tpanel === targetTab);
+      });
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     10. Noelle-Neumann Spiral of Silence Canvas Simulator (Qualitative Levels)
      ------------------------------------------------------------------------ */
   const spiralCanvas = document.getElementById('spiralCanvas');
   const spiralBtns = document.querySelectorAll('.spiral-step-btn');
@@ -304,23 +321,29 @@
     {
       badge: 'Fase 01 • Prima della viralità',
       title: 'Isolamento atomizzato e timore dello stigma',
-      text: "La paura dell'isolamento e della colpevolizzazione (victim-blaming) blocca la presa di parola: ogni sopravvissuta percepisce il proprio vissuto come isolato.",
-      vis: 14,
-      fear: 84
+      text: "La paura dell'isolamento e della colpevolizzazione (victim-blaming) frena la presa di parola: molti sopravvissuti reprimono il trauma anche per decenni percependolo come indicibile in pubblico.",
+      visLabel: 'Bassa',
+      visWidth: 18,
+      fearLabel: 'Alta',
+      fearWidth: 82
     },
     {
       badge: 'Fase 02 • Massa critica del "Too"',
       title: 'Inversione virale del clima d’opinione',
-      text: "La vicinanza esperienziale (Lippmann) tra amici e colleghi rende visibile la portata sistemica degli abusi: il ruggito collettivo abbatte la vergogna e ribalta la spirale.",
-      vis: 88,
-      fear: 24
+      text: "La vicinanza esperienziale (Lippmann) tra amici, familiari e colleghi dà un volto umano alle statistiche: il «ruggito collettivo» rimuove la vergogna e collega visibilità individuale e collettiva.",
+      visLabel: 'Molto alta',
+      visWidth: 88,
+      fearLabel: 'Ridotta',
+      fearWidth: 22
     },
     {
       badge: 'Fase 03 • Backlash e vulnerabilità di piattaforma',
-      title: 'Molestie in rete e ritorno dell’autocensura',
-      text: "Aggressori coordinati, trolling misogino e l'inerzia moderativa di Twitter colpiscono chi si espone (soprattutto minoranze prive di scudi simbolici), riattivando la spirale del silenzio.",
-      vis: 52,
-      fear: 71
+      title: 'Molestie in rete e ritorno selettivo dell’autocensura',
+      text: "Connessioni virtuali con gli aggressori (@jennyanthro), trolling misogino e l'inerzia di @TwitterSupport ('Twitter NON è uno spazio sicuro') riattivano rischi e silenzio per i soggetti più vulnerabili.",
+      visLabel: 'Moderata / Selettiva',
+      visWidth: 50,
+      fearLabel: 'Medio-alta (riattivata)',
+      fearWidth: 72
     }
   ];
 
@@ -353,7 +376,6 @@
         n.y = n.baseY + Math.cos(t * 0.9 + n.phase) * 3.5;
       });
 
-      // Draw edges depending on stage
       for (let i = 0; i < nodes.length; i++) {
         for (let j = i + 1; j < nodes.length; j++) {
           const a = nodes[i];
@@ -391,7 +413,6 @@
         }
       }
 
-      // Draw nodes
       nodes.forEach((n, idx) => {
         let color = '#7a6f78';
         let r = 5.5;
@@ -468,24 +489,28 @@
         spiralStageBadge.textContent = st.badge;
         spiralStageTitle.textContent = st.title;
         spiralStageText.textContent = st.text;
-        meterVisVal.textContent = st.vis + '%';
-        meterVisBar.style.width = st.vis + '%';
-        meterFearVal.textContent = st.fear + '%';
-        meterFearBar.style.width = st.fear + '%';
+        meterVisVal.textContent = st.visLabel;
+        meterVisBar.style.width = st.visWidth + '%';
+        meterFearVal.textContent = st.fearLabel;
+        meterFearBar.style.width = st.fearWidth + '%';
         meterFearBar.style.backgroundColor = idx === 2 ? '#f5b041' : '#938790';
       }
     });
   });
 
   /* ------------------------------------------------------------------------
-     10. Maintenance Practices <-> Counter-Framing Table Sync
+     11. Five Maintenance Practices <-> Table <-> Sample Tweets Sync
      ------------------------------------------------------------------------ */
   const maintCards = document.querySelectorAll('.maintenance-card');
   const maintRows = document.querySelectorAll('[data-maint-row]');
+  const maintTabs = document.querySelectorAll('[data-maint-tab]');
+  const maintPanels = document.querySelectorAll('[data-maint-panel]');
 
   function selectMaintenance(idx) {
     maintCards.forEach((c) => c.classList.toggle('active', Number(c.dataset.maint) === idx));
     maintRows.forEach((r) => r.classList.toggle('row-highlighted', Number(r.dataset.maintRow) === idx));
+    maintTabs.forEach((t) => t.classList.toggle('active', Number(t.dataset.maintTab) === idx));
+    maintPanels.forEach((p) => p.classList.toggle('active', Number(p.dataset.maintPanel) === idx));
   }
 
   maintCards.forEach((card) => {
@@ -495,9 +520,12 @@
     row.style.cursor = 'pointer';
     row.addEventListener('click', () => selectMaintenance(Number(row.dataset.maintRow)));
   });
+  maintTabs.forEach((tab) => {
+    tab.addEventListener('click', () => selectMaintenance(Number(tab.dataset.maintTab)));
+  });
 
   /* ------------------------------------------------------------------------
-     11. Urbinati Diarchy Bridge Toggle
+     12. Urbinati Diarchy Bridge Toggle
      ------------------------------------------------------------------------ */
   const bridgeToggleBtn = document.getElementById('bridgeToggleBtn');
   const diarchiaBridgeStatus = document.getElementById('diarchiaBridgeStatus');
@@ -527,7 +555,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     12. Final Classroom Discussion Lab (Stances, Hints, Notes & Markdown Export)
+     13. Final Classroom Discussion Lab (Stances, Hints, Notes & Markdown Export)
      ------------------------------------------------------------------------ */
   const stanceSliders = document.querySelectorAll('.stance-slider');
   const noteInputs = document.querySelectorAll('.seminar-notes-input');
@@ -575,14 +603,14 @@
   if (exportNotesBtn) {
     exportNotesBtn.addEventListener('click', () => {
       const questions = [
-        '1. #MeToo ha costruito una politica della visibilità o è rimasto nell\'economia dei like?',
+        "1. #MeToo ha costruito una politica della visibilità o è rimasto nell'economia dei like?",
         '2. Come ridurre il peso dei capitali simbolici e delle celebrità nei movimenti digitali?',
-        '3. Quali ponti servono per portare l\'opinione fuori dalla bolla verso riforme concrete?'
+        "3. Quali ponti servono per portare l'opinione fuori dalla bolla verso riforme concrete?"
       ];
 
       const lines = [
         '# Sintesi Discussione Seminario — #MeToo e visibilità femminista in rete',
-        'Riferimento: Rosemary Clark-Parsons (2019), Sociologia dei Media',
+        'Riferimento primario: Rosemary Clark-Parsons (2019), Feminist Media Studies, DOI: 10.1080/14680777.2019.1628797',
         ''
       ];
 
@@ -627,28 +655,37 @@
   }
 
   /* ------------------------------------------------------------------------
-     13. Searchable Scholars & Theoretical Lenses Drawer
+     14. Expanded Searchable Scholars & Theoretical Lenses Drawer
      ------------------------------------------------------------------------ */
   const scholars = [
-    { name: 'Rosemary Clark-Parsons (2019)', role: 'Autrice del caso di studio: analizza #MeToo come pratica riflessiva (both/and) su 27.419 tweet.', target: '#sezione-02', label: 'Metodi & Risultati' },
-    { name: 'Tarana Burke (2006)', role: 'Fonda il movimento originario "me too" per giovani donne di colore basato sull’empatia condivisa.', target: '#genealogia', label: 'Genealogia' },
-    { name: 'Roman Jakobson', role: 'Funzioni del linguaggio applicate a #MeToo: espressiva, conativa (#ididnt), poetica e referenziale.', target: '#genealogia', label: 'Anatomia #MeToo' },
-    { name: 'Judith Butler (1990)', role: 'Svolta anti-essenzialista (both/and oltre il binarismo) e parola performativa che destabilizza i discorsi egemoni.', target: '#sezione-01', label: 'Sezione 01' },
-    { name: 'Iris Marion Young (1997)', role: 'Attivismo discorsivo e politica della visibilità contro norme che giustificano gli abusi.', target: '#sezione-01', label: 'Sezione 01' },
-    { name: 'Jürgen Habermas (critica a)', role: 'Superamento della sfera pubblica neutrale: le identità ferite non restano sospese ma entrano in scena.', target: '#sezione-01', label: 'Sezione 01' },
-    { name: 'Sarah Banet-Weiser (2018)', role: 'Teorizza l’economia della visibilità: rischio di mercificazione algoritmica del femminismo popolare.', target: '#sezione-01', label: 'Politica vs Economia' },
-    { name: 'Nancy Fraser (1995)', role: 'Critica del riconoscimento disgiunto dalla redistribuzione e rischi di recupero neoliberale.', target: '#sezione-01', label: 'Politica vs Economia' },
-    { name: 'Carol Hanisch (1969)', role: '"Il personale è politico": radice teorica della politica della visibilità femminista.', target: '#sezione-01', label: 'Politica vs Economia' },
-    { name: 'Benkler, Castells (2015), Shirky', role: 'Polo tecno-ottimista: le reti digitali abbassano i costi di coordinamento e aprono nuove sfere pubbliche.', target: '#sezione-01', label: 'Due Poli' },
-    { name: 'Gladwell (2010), Morozov', role: 'Polo tecno-pessimista: critica allo slacktivism a basso rischio e alla sorveglianza digitale.', target: '#sezione-01', label: 'Due Poli' },
-    { name: 'Charles Tilly & Sidney Tarrow', role: 'Contentious performances: il conflitto vitale politicizza il vissuto personale.', target: '#sezione-01', label: 'Sezione 01' },
-    { name: 'Affaire Dreyfus (1894) & Thrift (2014)', role: 'L’opinione pubblica come tribunale permanente, democrazia sanzionatoria e feminist meme event.', target: '#sezione-01', label: 'Opinione Pubblica' },
-    { name: 'Paul Lazarsfeld & AoIR (2012)', role: 'Dalla misura statistica tramite sondaggi ai campioni API semi-casuali, con tutela etica tramite pseudonimi e parafrasi.', target: '#sezione-02', label: 'Sezione 02' },
-    { name: 'Walter Lippmann', role: 'Vicinanza esperienziale: amici e colleghi danno un volto concreto a statistiche astratte.', target: '#sezione-03', label: 'Risultati I' },
-    { name: 'Carole Pateman', role: 'Funzione educativa della partecipazione: gli alleati uomini ripensano misoginia e comportamenti quotidiani.', target: '#sezione-03', label: 'Risultati I' },
-    { name: 'Elisabeth Noelle-Neumann', role: 'Spirale del silenzio: spezzata dall’onda virale del "Too", ma riattivata da molestie online e inerzia di Twitter.', target: '#sezione-03', label: 'Spirale del Silenzio' },
-    { name: 'Pierre Bourdieu', role: 'Capitale simbolico ed economico determinano chi ottiene ascolto e la costruzione mediale della "vittima ideale".', target: '#sezione-03', label: 'Risultati II' },
-    { name: 'Nadia Urbinati', role: 'Democrazia come diarchia tra opinione e volontà: senza ponti fuori dalla bolla social la diarchia resta incompiuta.', target: '#valutazione-critica', label: 'Valutazione Critica' }
+    { name: 'Rosemary Clark-Parsons (2016, 2019)', role: 'Autrice dello studio (Annenberg School & Alice Paul Center, UPenn): analizza #MeToo (27.419 tweet) come processo ricorsivo fondato su cura e responsabilità; già autrice dello studio su #WhyIStayed (2016).', target: '#top', label: 'Scheda & Studio' },
+    { name: 'Tarana Burke (2006) & Just Be Inc (2013)', role: 'Attivista di Philadelphia che nel 2006 fonda il movimento "me too" («empowerment attraverso l’empatia») per giovani donne di colore sopravvissute a violenza sessuale.', target: '#genealogia', label: 'Genealogia' },
+    { name: 'Yazhe Wang & Baihua Zheng (2014)', role: 'Distinguono la diffusione degli hashtag a picco singolo (single-spike) dal modello a picchi multipli (multi-spike) seguito da #MeToo nei primi tre mesi.', target: '#genealogia', label: 'Picchi Multipli' },
+    { name: 'Alison Main (2017) & Andrea Park (2017)', role: 'Documentano le metriche virali: 109.451 tweet (Main) e oltre 12 milioni di post e commenti Facebook in 24h, fino a 85 Paesi e 1,7 milioni di tweet (Park).', target: '#genealogia', label: 'Metriche Virali' },
+    { name: 'Nick Couldry (2010)', role: 'Media as practice: concepire i social media come pratiche situate anziché meri strumenti per superare il dualismo attivismo vs. slacktivism.', target: '#sezione-01', label: 'Sezione 01' },
+    { name: 'Stacey Young (1997)', role: 'Teorizza l’attivismo discorsivo femminista: promuovere nuove grammatiche e paradigmi sociali per decostruire i discorsi egemonici che scusano gli abusi.', target: '#sezione-01', label: 'Politica Visibilità' },
+    { name: 'Judith Butler (1990)', role: 'Svolta anti-essenzialista (both/and oltre il binarismo) e performatività del discorso come ripetizione stilizzata di atti capace di produrre effetti materiali.', target: '#sezione-01', label: 'Sezione 01' },
+    { name: 'Jeffery C. Alexander (2004)', role: 'Cultural pragmatics: le performance sociali mostrano agli altri il significato della propria situazione sociale e creano solidarietà autentica tra attori e pubblico.', target: '#sezione-01', label: 'Politica Visibilità' },
+    { name: 'Charles Tilly & Sidney Tarrow (2015)', role: 'Contentious performances (performance conflittuali): repertori simbolici pubblici che politicizzano il vissuto personale.', target: '#sezione-01', label: 'Politica Visibilità' },
+    { name: 'Carol Hanisch (1969)', role: '«Il personale è politico»: radice storica dei movimenti femministi statunitensi per denaturalizzare le norme di genere quotidiane.', target: '#sezione-01', label: 'Politica Visibilità' },
+    { name: 'Samantha C. Thrift (2014)', role: 'Definisce gli hashtag ipervisibili (es. #YesAllWomen, #MeToo) come feminist meme event: punti di riferimento condivisi per narrare la violenza di genere.', target: '#sezione-01', label: 'Opinione Pubblica' },
+    { name: 'Mendes, Ringrose & Keller (2018) & Rentschler (2017)', role: 'Documentano come l’attivismo femminista digitale e di cura anti-carceraria produca impatti materiali duraturi sui partecipanti e sul pubblico.', target: '#sezione-01', label: 'Politica Visibilità' },
+    { name: 'Sarah Banet-Weiser (2015a, 2015b, 2018)', role: 'Distingue politica ed economia della visibilità e analizza l’intreccio tra femminismo popolare e popular misogyny (backlash e molestie in rete).', target: '#sezione-01', label: 'Politica vs Economia' },
+    { name: 'Nancy Fraser (1995)', role: 'Critica a Butler: senza movimenti sociali organizzati, la performance simbolica è esposta alla triade di mercificazione, recupero e depoliticizzazione.', target: '#sezione-01', label: 'Economia Visibilità' },
+    { name: 'Urszula M. Pruchniewska (2017)', role: 'Analizza il rischio di cooptazione del femminismo digitale per scopi di self-branding come «femminista autentica».', target: '#sezione-01', label: 'Economia Visibilità' },
+    { name: 'Daniela Latina & Stevie Docherty (2014)', role: 'Evidenziano come il digital divide e la disuguaglianza di accesso tecnologico escludano le comunità più marginalizzate dalle campagne hashtag.', target: '#sezione-01', label: 'Economia Visibilità' },
+    { name: 'Maxfield (2016), Loken (2014) & Berents (2016)', role: 'Critica su #BringBackOurGirls: le campagne virali rischiano di semplificare disuguaglianze strutturali e mascherare il bisogno di organizzazione offline.', target: '#sezione-01', label: 'Economia Visibilità' },
+    { name: 'Cole (2015), Ganzer (2014) & Woods (2014)', role: 'Studiano il trolling disciplinante, le molestie online contro l’ipervisibilità femminista e l’inadeguatezza dei sistemi di segnalazione di Twitter.', target: '#sezione-01', label: 'Economia Visibilità' },
+    { name: 'Brown et al. (2017), Loza (2014), Rodino-Colocino (2014), Tynes et al. (2016)', role: 'Studi sulle coalizioni intersezionali in rete: #SayHerName, #SolidarityIsForWhiteWomen, #YesAllWomen e #BlackLivesMatter.', target: '#sezione-01', label: 'Genealogia Hashtag' },
+    { name: 'Magness (2017), Walsh & Blackwell (2018), Nyren (2018), Faludi (2017), Kipnis (2018)', role: 'Mappano le critiche polarizzate a #MeToo: «caccia alle streghe» / «puritanesimo misandrico» (gone too far) vs. mero spettacolo mediale (not far enough).', target: '#sezione-01', label: 'Critiche Polarizzate' },
+    { name: 'Miles, Huberman & Saldaña (2013)', role: 'Metodo di codifica qualitativa induttiva applicato da Clark-Parsons (metà dei meta-tweet → 4 categorie tematiche su entrambi i sottocampioni).', target: '#sezione-02', label: 'Metodologia' },
+    { name: 'González-Bailón et al. (2014) & Morstatter et al. (2013)', role: 'Analizzano i bias di selezione della Twitter Streaming API (~1% semi-casuale) rispetto alla Twitter Firehose completa (Nota 1 del saggio).', target: '#sezione-02', label: 'Metodologia' },
+    { name: 'AoIR (2012) & Paul Lazarsfeld', role: 'Dai sondaggi statistici ai campioni API, con tutela etica AoIR (pseudonimi e lievi modifiche lessicali, eccetto enti non profit e figure pubbliche).', target: '#sezione-02', label: 'Etica & Opinione' },
+    { name: 'Melanie Randall (2010) & P.R. Lockhart (2017)', role: 'Definiscono il tropo della «vittima ideale» (donne benestanti, bianche, cisgender, eterosessuali e attraenti) e l’oscuramento delle lavoratrici a basso salario.', target: '#sezione-03', label: 'Risultati II' },
+    { name: 'Benkler (2006), Castells (2011, 2015), Shirky (2008) vs. Gladwell (2010), Morozov (2011)', role: 'I due poli classici del dibattito su attivismo digitale e costi di coordinamento contro slacktivism e sorveglianza.', target: '#sezione-01', label: 'Due Poli' },
+    { name: 'Roman Jakobson & Jürgen Habermas', role: 'Lenti teoriche del seminario: anatomia funzionale dell’hashtag (espressiva, conativa, poetica, referenziale) e superamento della sfera pubblica neutrale.', target: '#genealogia', label: 'Lenti Teoriche' },
+    { name: 'Lippmann, Pateman, Noelle-Neumann & Bourdieu', role: 'Lenti sociologiche su vicinanza esperienziale, funzione educativa, rottura/ritorno della spirale del silenzio e asimmetrie di capitale simbolico.', target: '#sezione-03', label: 'Risultati I–II' },
+    { name: 'Nadia Urbinati', role: 'Democrazia rappresentativa come diarchia tra opinione e volontà: rischio che #MeToo resti confinato nella bolla social senza tradursi in riforme.', target: '#valutazione-critica', label: 'Valutazione Critica' }
   ];
 
   const glossaryOpenBtn = document.getElementById('glossaryOpenBtn');
@@ -657,6 +694,10 @@
   const glossaryDrawer = document.getElementById('glossaryDrawer');
   const scholarSearchInput = document.getElementById('scholarSearchInput');
   const scholarListContainer = document.getElementById('scholarListContainer');
+
+  if (glossaryOpenBtn) {
+    glossaryOpenBtn.textContent = `Autori & Teorie (${scholars.length})`;
+  }
 
   function renderScholars(query) {
     if (!scholarListContainer) return;
